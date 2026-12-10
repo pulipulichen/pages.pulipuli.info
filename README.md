@@ -31,6 +31,8 @@ Official GitHub Pages website for pulipuli.info, hosting public project and appl
 
 - **Hotspot Launcher** (`info.pulipuli.app.hotspotlauncher`): [public privacy policy](https://pages.pulipuli.info/info.pulipuli.app.hotspotlauncher/) · [Canonical HTML source](https://github.com/pulipulichen/Android-Hotspot-Launcher/blob/main/google_play/privacy-policy.html)
 
+- **Voice Mode Launcher** (`tw.ericstar.chatgptvoicelauncher`): [public privacy policy](https://pages.pulipuli.info/tw.ericstar.chatgptvoicelauncher/) · [Canonical HTML source](https://github.com/pulipulichen/Android-ChatGPT-Voice-Launcher/blob/main/google_play/privacy-policy.html)
+
 When the policy changes, update the HTML in the Android app repository first, then copy the exact same file to this package-name folder. Keep the URL in the app's `google_play/APP_METADATA.md`, Google Play instructions, and in-app About page aligned with the published page. Verify the public URL after deployment.
 
 ## Google OAuth notes
