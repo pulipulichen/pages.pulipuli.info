@@ -34,7 +34,8 @@ a { color: LinkText; }
 <h2>Audio, microphone, and conversations</h2>
 <p>This app does not request the Android microphone permission, record audio, perform speech recognition, store transcripts, or implement always-on listening or hotword detection. Its compatibility recognition-service endpoint does not start recording; it immediately returns an error. The official ChatGPT app is responsible for sign-in, microphone access, audio capture, speech processing, and the voice conversation. OpenAI handles information processed by its app under its own terms and privacy policy. This launcher does not control that separate app's data practices.</p>
 <h2>Android permissions and system components</h2>
-<p>The reviewed app manifest does not declare runtime or network permissions. In particular, it does not request microphone, camera, location, contacts, storage, Bluetooth, notification, or Internet access. Its voice-interaction services are protected by Android's system-level <code>android.permission.BIND_VOICE_INTERACTION</code> permission so that the Android system can bind to them as part of the assistant flow.</p>
+<p>The reviewed app manifest does not declare runtime or network permissions. In particular, it does not request microphone, camera, location, contacts, storage, Bluetooth, notification posting, or Internet permissions. Its voice-interaction services are protected by Android's system-level <code>android.permission.BIND_VOICE_INTERACTION</code> permission so that the Android system can bind to them as part of the assistant flow.</p>
+<p>For the optional ChatGPT Voice toggle, you can grant notification access in Android Settings. When you trigger the toggle or run the hang-up test, the app checks ChatGPT notification titles and actions on the device to find the voice call and request hang-up. It does not read notification bodies or store, log, or transmit notification contents. You can revoke notification access in Android Settings.</p>
 <p>The app may open Android's default-app settings when you choose to set it as the default digital assistant. Android system settings and the official ChatGPT app operate separately from this launcher.</p>
 <h2>Local storage, retention, and deletion</h2>
 <p>Android app backup is disabled in the manifest, and the backup and device-transfer rules exclude app data. Restore and save the default target to remove your custom target. Clearing this app’s storage or uninstalling it removes all of its saved settings.</p>
@@ -60,7 +61,8 @@ a { color: LinkText; }
 <h2>音訊、麥克風與對話</h2>
 <p>本 App 不要求 Android 麥克風權限、不錄音、不執行語音辨識、不儲存逐字稿，也不實作常駐聆聽或喚醒詞偵測。為相容 Android 語音助理設定而宣告的辨識服務不會開始錄音，而是立即回傳錯誤。登入、麥克風存取、音訊擷取、語音處理與語音對話均由官方 ChatGPT App 負責。OpenAI 會依其自身條款及隱私權政策處理該 App 所處理的資訊；本轉接工具無法控制該獨立 App 的資料處理方式。</p>
 <h2>Android 權限與系統元件</h2>
-<p>經檢查的 App Manifest 沒有宣告執行階段或網路權限，尤其不要求麥克風、相機、位置、聯絡人、儲存空間、藍牙、通知或 Internet 權限。語音助理服務受到 Android 系統層級的 <code>android.permission.BIND_VOICE_INTERACTION</code> 權限保護，讓 Android 系統能在助理流程中繫結這些服務。</p>
+<p>經檢查的 App Manifest 沒有宣告執行階段或網路權限，尤其不要求麥克風、相機、位置、聯絡人、儲存空間、藍牙、發布通知或 Internet 權限。語音助理服務受到 Android 系統層級的 <code>android.permission.BIND_VOICE_INTERACTION</code> 權限保護，讓 Android 系統能在助理流程中繫結這些服務。</p>
+<p>如要使用 ChatGPT 語音切換，可在 Android 設定授予通知存取權。觸發切換或測試掛斷時，本 App 只在裝置上檢查 ChatGPT 的通知標題和動作，以辨識語音會話並要求掛斷。本 App 不讀取通知正文，也不儲存、記錄或傳送通知內容。你可在 Android 設定撤銷通知存取權。</p>
 <p>當你選擇將本 App 設為預設數位助理時，本 App 可能開啟 Android 的預設應用程式設定。Android 系統設定及官方 ChatGPT App 均獨立於本轉接工具運作。</p>
 <h2>本機儲存、保存期限與刪除</h2>
 <p>App Manifest 已停用 Android App 備份，備份與裝置移轉規則也排除 App 資料。恢復並儲存預設值即可清除自訂目標。清除本 App 的儲存空間或解除安裝可移除所有已儲存的設定。</p>
